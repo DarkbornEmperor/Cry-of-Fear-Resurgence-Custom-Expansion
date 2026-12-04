@@ -9,11 +9,11 @@ if SERVER then
     resource.AddWorkshop("2573915612") -- Base CoFR Addon
 end
 
--- Cry of Fear: Custom Expansion --
+-- Cry of Fear: Custom Expansion
 local spawnCategory = "CoF Resurgence"
 //VJ.AddCategoryInfo(spawnCategory, {Icon = "vj_cofr/icons/cofrce.png"})
 
--- Enemies --
+-- Enemies
 local subCategory = "Cry of Fear: Custom Expansion"
 VJ.AddNPC("Baby", "npc_vj_cofrce_baby", spawnCategory, {SubCategory = subCategory})
 VJ.AddNPC("Children", "npc_vj_cofrce_children", spawnCategory, {SubCategory = subCategory})
@@ -48,17 +48,17 @@ VJ.AddNPC("Taller", "npc_vj_cofrce_taller", spawnCategory, {SubCategory = subCat
 VJ.AddNPC("Taller 2", "npc_vj_cofrce_taller2", spawnCategory, {SubCategory = subCategory})
 VJ.AddNPC("Upper", "npc_vj_cofrce_upper", spawnCategory, {SubCategory = subCategory})
 
--- Bosses --
+-- Bosses
 VJ.AddNPC("Carcass", "npc_vj_cofrce_carcass", spawnCategory, {SubCategory = subCategory})
 VJ.AddNPC("Craig", "npc_vj_cofrce_craig", spawnCategory, {SubCategory = subCategory})
 VJ.AddNPC("Sawcrazy", "npc_vj_cofrce_sawcrazy", spawnCategory, {SubCategory = subCategory})
 VJ.AddNPC("Sawer", "npc_vj_cofrce_sawer", spawnCategory, {SubCategory = subCategory})
 VJ.AddNPC("Sawrunner", "npc_vj_cofrce_sawrunner", spawnCategory, {SubCategory = subCategory})
 
--- Afraid of Monsters: Director's Cut Remod --
+-- Afraid of Monsters: Director's Cut Remod
 spawnCategory = "CoF Resurgence: AoM"
 
--- Enemies --
+-- Enemies
 subCategory = "Afraid of Monsters: Director's Cut - Remod"
 VJ.AddNPC("Face (Remod)", "npc_vj_cofraomr_face", spawnCategory, {SubCategory = subCategory})
 VJ.AddNPC("Ghost (Remod)", "npc_vj_cofraomr_ghost", spawnCategory, {SubCategory = subCategory})
@@ -71,15 +71,15 @@ VJ.AddNPC("Twitcher 2 (Remod)", "npc_vj_cofraomr_twitcher2", spawnCategory, {Sub
 VJ.AddNPC("Twitcher 3 (Remod)", "npc_vj_cofraomr_twitcher3", spawnCategory, {SubCategory = subCategory})
 VJ.AddNPC("Twitcher 4 (Remod)", "npc_vj_cofraomr_twitcher4", spawnCategory, {SubCategory = subCategory})
 
--- Bosses --
+-- Bosses
 VJ.AddNPC("The Addiction (Remod)", "npc_vj_cofraomr_addiction", spawnCategory, {SubCategory = subCategory})
 
--- Friendlies --
+-- Friendlies
 VJ.AddNPC("David Leatherhoff (Remod)", "npc_vj_cofraomr_david", spawnCategory, {SubCategory = subCategory})
 VJ.AddNPC("David Leatherhoff (Dead) (Remod)", "npc_vj_cofraomr_david_dead", spawnCategory, {SubCategory = subCategory})
 
--- Misc/Hazards --
+-- Misc/Hazards
 VJ.AddNPC("Devourer (Remod)", "npc_vj_cofraomr_devourer", spawnCategory, {SubCategory = subCategory, OnCeiling = true, Offset = 0})
 
--- Apparitions --
+-- Apparitions
 VJ.AddNPC("David (Hanging) (Remod)", "sent_vj_cofraomr_david_hanging", spawnCategory, {SubCategory = subCategory})
