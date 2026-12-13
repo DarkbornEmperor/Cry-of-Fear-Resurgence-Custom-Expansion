@@ -85,13 +85,13 @@ function ENT:OnMeleeAttackExecute(status, ent, isProp)
     if status == "PreDamage" then
         local myBG = self:GetBodygroup(0)
         if myBG == 2 then
-            if self.MeleeAttack_IsPropAttack && (ent.VJ_ID_Prop or VJ.IsProp(ent)) then
+            if ent.VJ_ID_Prop or VJ.IsProp(ent) then
                 self.SoundTbl_MeleeAttackExtra = "vj_cofr/aom/weapons/axe/Axe_hit.wav"
             else
                 self.SoundTbl_MeleeAttackExtra = "vj_cofr/aom/weapons/axe/Axe_hitbody.wav"
             end
         elseif myBG == 0 or myBG == 1 then
-            if self.MeleeAttack_IsPropAttack && (ent.VJ_ID_Prop or VJ.IsProp(ent)) then
+            if ent.VJ_ID_Prop or VJ.IsProp(ent) then
                 self.SoundTbl_MeleeAttackExtra = attHammerHitWall
             else
                 self.SoundTbl_MeleeAttackExtra = attHammerHit
