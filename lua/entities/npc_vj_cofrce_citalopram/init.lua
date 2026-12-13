@@ -7,7 +7,7 @@ include("shared.lua")
     without the prior written consent of the author, unless otherwise indicated for stand-alone materials.
 -----------------------------------------------*/
 ENT.Model = "models/vj_cofr/cofce/citalopram.mdl"
-    -- ====== Sound File Paths ====== --
+
 ENT.SoundTbl_MeleeAttackExtra = {
     "vj_cofr/cofce/drowned/knife_hitbody1.wav",
     "vj_cofr/cofce/drowned/knife_hitbody2.wav"

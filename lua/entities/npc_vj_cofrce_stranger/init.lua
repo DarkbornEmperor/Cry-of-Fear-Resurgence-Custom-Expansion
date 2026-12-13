@@ -7,7 +7,7 @@ include("shared.lua")
     without the prior written consent of the author, unless otherwise indicated for stand-alone materials.
 -----------------------------------------------*/
 ENT.Model = "models/vj_cofr/cofce/stranger.mdl"
-    -- ====== Sound File Paths ====== --
+
 ENT.SoundTbl_Stranger_HeartBeat =
     "vj_cofr/cofce/stranger/st_hearbeat.wav"
 

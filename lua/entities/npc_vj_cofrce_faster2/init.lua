@@ -7,7 +7,7 @@ include("shared.lua")
     without the prior written consent of the author, unless otherwise indicated for stand-alone materials.
 -----------------------------------------------*/
 ENT.Model = "models/vj_cofr/cofce/faster2.mdl"
-    -- ====== Sound File Paths ====== --
+
 ENT.SoundTbl_FootStep =
     "vj_cofr/cofce/faster/faster_step.wav"
 

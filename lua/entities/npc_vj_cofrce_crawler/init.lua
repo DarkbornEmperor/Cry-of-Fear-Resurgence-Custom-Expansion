@@ -7,7 +7,7 @@ include("shared.lua")
     without the prior written consent of the author, unless otherwise indicated for stand-alone materials.
 -----------------------------------------------*/
 ENT.Model = "models/vj_cofr/cofce/crawler.mdl"
-    -- ====== Sound File Paths ====== --
+
 ENT.SoundTbl_FootStep = {
     "vj_cofr/cofce/slower/k_crawl1.wav",
     "vj_cofr/cofce/slower/k_crawl2.wav",
@@ -17,10 +17,15 @@ ENT.SoundTbl_FootStep = {
     "vj_cofr/cofce/slower/k_crawl6.wav",
     "vj_cofr/cofce/slower/k_crawl7.wav"
 }
-ENT.SoundTbl_MeleeAttackExtra = {
+ENT.SoundTbl_MeleeAttackDef = {
     "vj_cofr/cofce/slower/hammer_strike1.wav",
     "vj_cofr/cofce/slower/hammer_strike2.wav",
     "vj_cofr/cofce/slower/hammer_strike3.wav"
+}
+ENT.SoundTbl_MeleeAttackWall = {
+    "vj_cofr/cofce/slower/hammer_strike_wall1.wav",
+    "vj_cofr/cofce/slower/hammer_strike_wall2.wav",
+    "vj_cofr/cofce/slower/hammer_strike_wall3.wav"
 }
 ENT.SoundTbl_MeleeAttackMiss = {
     "vj_cofr/cofce/slower/hammer_miss1.wav",

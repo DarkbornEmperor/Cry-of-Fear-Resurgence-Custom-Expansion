@@ -7,7 +7,7 @@ include("shared.lua")
     without the prior written consent of the author, unless otherwise indicated for stand-alone materials.
 -----------------------------------------------*/
 ENT.Model = "models/vj_cofr/cofce/sawrunner.mdl"
-    -- ====== Sound File Paths ====== --
+
 ENT.SoundTbl_MeleeAttackExtra =
     "vj_cofr/cofce/sawrunner/chainsaw_attack_hit.wav"
 

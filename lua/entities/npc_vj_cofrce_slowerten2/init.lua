@@ -7,6 +7,21 @@ include("shared.lua")
     without the prior written consent of the author, unless otherwise indicated for stand-alone materials.
 -----------------------------------------------*/
 ENT.Model = "models/vj_cofr/cofce/slowerten2.mdl"
+
+ENT.SoundTbl_MeleeAttackDef = {
+    "vj_cofr/cofce/slower/hammer_strike1.wav",
+    "vj_cofr/cofce/slower/hammer_strike2.wav",
+    "vj_cofr/cofce/slower/hammer_strike3.wav"
+}
+ENT.SoundTbl_MeleeAttackWall = {
+    "vj_cofr/cofce/slower/hammer_strike_wall1.wav",
+    "vj_cofr/cofce/slower/hammer_strike_wall2.wav",
+    "vj_cofr/cofce/slower/hammer_strike_wall3.wav"
+}
+ENT.SoundTbl_MeleeAttackMiss = {
+    "vj_cofr/cofce/slower/hammer_miss1.wav",
+    "vj_cofr/cofce/slower/hammer_miss2.wav"
+}
  ---------------------------------------------------------------------------------------------------------------------------------------------
 function ENT:Slower_Init()
     self.SoundTbl_Alert = {

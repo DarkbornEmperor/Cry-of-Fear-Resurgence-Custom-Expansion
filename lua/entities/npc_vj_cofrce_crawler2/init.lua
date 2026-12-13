@@ -7,7 +7,7 @@ include("shared.lua")
     without the prior written consent of the author, unless otherwise indicated for stand-alone materials.
 -----------------------------------------------*/
 ENT.Model = "models/vj_cofr/cofce/crawler2.mdl"
-    -- ====== Sound File Paths ====== --
+
 ENT.SoundTbl_FootStep = {
     "vj_cofr/cofce/slower/k_crawl1.wav",
     "vj_cofr/cofce/slower/k_crawl2.wav",
@@ -21,6 +21,11 @@ local attHammerHit = {
     "vj_cofr/cofce/slower/hammer_strike1.wav",
     "vj_cofr/cofce/slower/hammer_strike2.wav",
     "vj_cofr/cofce/slower/hammer_strike3.wav"
+}
+local attHammerHitWall = {
+    "vj_cofr/cofce/slower/hammer_strike_wall1.wav",
+    "vj_cofr/cofce/slower/hammer_strike_wall2.wav",
+    "vj_cofr/cofce/slower/hammer_strike_wall3.wav"
 }
 local attHammerMiss = {
     "vj_cofr/cofce/slower/hammer_miss1.wav",
@@ -90,6 +95,25 @@ function ENT:OnMeleeAttack(status, enemy)
             self.MeleeAttackDamageType = DMG_CLUB
             self.SoundTbl_MeleeAttackExtra = attHammerHit
             self.SoundTbl_MeleeAttackMiss = attHammerMiss
+        end
+    end
+end
+---------------------------------------------------------------------------------------------------------------------------------------------
+function ENT:OnMeleeAttackExecute(status, ent, isProp)
+    if status == "PreDamage" then
+        local myBG = self:GetBodygroup(0)
+        if myBG == 0 then
+            if ent.VJ_ID_Prop or VJ.IsProp(ent) then
+                self.SoundTbl_MeleeAttackExtra = "vj_cofr/aom/weapons/axe/Axe_hit.wav"
+            else
+                self.SoundTbl_MeleeAttackExtra = "vj_cofr/aom/weapons/axe/Axe_hitbody.wav"
+            end
+        elseif myBG == 1 or myBG == 2 or myBG == 3 or myBG == 4 or myBG == 5 then
+            if ent.VJ_ID_Prop or VJ.IsProp(ent) then
+                self.SoundTbl_MeleeAttackExtra = attHammerHitWall
+            else
+                self.SoundTbl_MeleeAttackExtra = attHammerHit
+            end
         end
     end
 end
